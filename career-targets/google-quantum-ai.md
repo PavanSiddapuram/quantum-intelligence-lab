@@ -1,46 +1,36 @@
-# Target strategy — Google Quantum AI
+# Google Quantum AI — role case study
 
-**Target window:** 24 months (reviewed 9 December 2026)  
-**Primary route:** software / infrastructure engineering inside a quantum research organization  
+Google remains a primary target, but it is one member of a broader employer universe. See the [organization landscape](organization-landscape.md) and [24-month roadmap](../ROADMAP.md).
+
+**Target window:** 24 months  
+**Primary route:** software / infrastructure engineering  
 **Research differentiator:** AI for quantum error correction and adaptive control
 
-## 1. Why this route
+## Why this route
 
-Google Quantum AI employs researchers, physicists, hardware engineers, and software engineers. A software engineer can contribute to the systems that make research and processor development possible without claiming to be a quantum physicist.
+Google Quantum AI builds quantum processors and a software stack. A software engineer can contribute to processor-design infrastructure, simulation orchestration, layout tooling, reproducibility, artifact storage and scientific data pipelines without claiming to be a quantum physicist.
 
-A current Google role, **Software Engineer, Processor Design Infrastructure, Quantum AI**, describes ownership of chip-design workflow software: CI/CD, cloud simulation orchestration, layout-tool integrations, reproducibility, artifact storage, and scientific data pipelines.
+A current Google role, **Software Engineer, Processor Design Infrastructure, Quantum AI**, lists a bachelor's degree or equivalent practical experience; two years of software development in Python/C++/Go/Rust including Python; two years building CI/CD pipelines, build systems or developer infrastructure; and Linux, Git and automated testing. Preferred experience includes cloud/container workflows, HPC scheduling, scientific data pipelines, artifact stores, EDA tools and partnering with hardware engineers/physicists.
 
-Its listed minimum qualifications include:
-- Bachelor's degree in CS, EE, Physics, a related technical field, or equivalent practical experience.
-- Two years of software development in Python, C++, Go, or Rust, including Python.
-- Two years building CI/CD pipelines, build systems, or developer infrastructure.
-- Linux, Git, and automated testing.
+[Official posting](https://www.google.com/about/careers/applications/jobs/results/121755350285066950-software-engineer-processor-design-infrastructure-quantum-ai)
 
-Preferred qualifications include cloud/container workflows, HPC scheduling, EDA/layout tools, engineering/scientific data pipelines, artifact stores, and collaboration with hardware engineers or physicists.
+A **Senior Software Engineer, Quantum AI** posting lists three years of software development, two years of systems design and Python; preferred qualifications include C++/Rust or HPC, MLIR, quantum-control context and Cirq/Stim familiarity.
 
-Official listing: https://www.google.com/about/careers/applications/jobs/results/121755350285066950-software-engineer-processor-design-infrastructure-quantum-ai
+[Official posting](https://www.google.com/about/careers/applications/jobs/results/75866544231326406-senior-software-engineer-quantum-ai)
 
-A current **Senior Software Engineer, Quantum AI** listing asks for a bachelor's degree or equivalent, three years of software-development experience, two years of system design, and Python. Preferred qualifications include C++/Rust or HPC, MLIR, neutral-atom/quantum-control knowledge, and Cirq or Stim familiarity.
+These are job-description snapshots, not guarantees that the same roles or criteria will exist in 2028.
 
-Official listing: https://www.google.com/about/careers/applications/jobs/results/75866544231326406-senior-software-engineer-quantum-ai
+## Research Scientist versus Software Engineer
 
-These are examples of requirements observed on 9 December 2026, not promises that the same openings or criteria will exist in 2028.
+Current Google QEC Research Scientist postings ask for a PhD or equivalent deep research experience and relevant research/publication experience. Experimental QEC roles also seek hands-on calibration/operation of quantum systems.
 
-## 2. Research Scientist versus Software Engineer
+- [QEC experiments role](https://www.google.com/about/careers/applications/jobs/results/141343429106770630-research-scientist-error-correction-experiments-quantum-ai)
+- [QEC research role](https://www.google.com/about/careers/applications/jobs/results/80321648309215942-research-scientist-quantum-error-correction-quantum-ai)
 
-Do not confuse these career tracks.
+**Two-year target:** software engineer / research software engineer / scientific infrastructure engineer.  
+**Longer-term target:** research scientist, if the required academic and research record is developed.
 
-Google QEC Research Scientist postings currently ask for a PhD or equivalent deep research experience and research/publication experience. Experimental QEC roles additionally seek experience operating, calibrating, or benchmarking quantum systems.
-
-Examples:
-- https://www.google.com/about/careers/applications/jobs/results/141343429106770630-research-scientist-error-correction-experiments-quantum-ai
-- https://www.google.com/about/careers/applications/jobs/results/80321648309215942-research-scientist-quantum-error-correction-quantum-ai
-
-**Two-year primary target:** Software Engineer / research software engineer / scientific infrastructure engineer.
-
-**Longer-term target:** Research Scientist, if you later develop the academic/research record that such roles require.
-
-## 3. Skill-to-evidence matrix
+## Skill-to-evidence matrix
 
 | Hiring signal | Evidence to build |
 |---|---|
@@ -49,42 +39,25 @@ Examples:
 | Linux, Git, automated testing | Reproducible development workflow |
 | Scientific data pipelines | Versioned experiment inputs, metadata, artifacts |
 | Workflow orchestration | Job queue, retry/idempotency, traceability |
-| C++ or Rust | Small tested systems component and profiling report |
-| Quantum software familiarity | Cirq/Qiskit circuits, Stim simulation, PyMatching baseline |
-| AI-for-quantum knowledge | Reproducible neural-decoder experiment and paper review |
-| Research communication | Technical report, limitations, reproducibility instructions |
-| Systems design | Architecture note and trade-off analysis for the workflow platform |
+| C++ or Rust | Tested systems component and profiling report |
+| Quantum software | Cirq/Qiskit/QDK circuits, Stim simulation, PyMatching baseline |
+| AI-for-quantum | Reproducible neural-decoder experiment and paper review |
+| Research communication | Technical report, limitations, reproduction instructions |
+| Systems design | Architecture note and trade-off analysis |
 
-## 4. Flagship research theme: learning from quantum errors
+## Research themes worth studying
 
-A strong fit for the AI direction is **learning-based quantum error correction and control**.
+Google has published research on neural decoding through AlphaQubit and on reinforcement learning for QEC control.
 
-Relevant Google work:
-- **AlphaQubit:** neural-network decoder for surface-code error correction. Google DeepMind overview: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphaqubit-quantum-error-correction/ ; Nature paper: https://www.nature.com/articles/s41586-024-08148-8
-- **Reinforcement learning control of quantum error correction:** Google Research overview: https://research.google/blog/towards-a-quantum-computer-that-learns-from-its-errors/ ; Nature paper: https://www.nature.com/articles/s41586-026-10759-2
+- [AlphaQubit overview](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphaqubit-quantum-error-correction/) · [Nature paper](https://www.nature.com/articles/s41586-024-08148-8)
+- [RL control overview](https://research.google/blog/towards-a-quantum-computer-that-learns-from-its-errors/) · [Nature paper](https://www.nature.com/articles/s41586-026-10759-2)
 
-A sensible learning progression:
-1. Understand stabilizer codes and syndrome measurement.
-2. Simulate small circuits and noise.
-3. Build a standard decoder baseline.
-4. Train a neural decoder on simulated data.
-5. Evaluate logical error rate, latency, sample needs, and robustness under noise-model shift.
-6. Build a separate toy control-drift environment and compare fixed, heuristic, and learned controllers.
+Use these as research inspiration. Never claim to reproduce Google's results unless the original method, data and conditions have actually been reproduced.
 
-Never claim to have replicated Google's results unless the original method, data, and experimental conditions have actually been reproduced.
+## Location and practical constraints
 
-## 5. Location and practical constraints
+The processor-design infrastructure posting checked for this plan lists Goleta, California. Other Quantum AI postings may list different US research locations. Recheck location, relocation and work-authorization requirements before applying. Do not assume there is an equivalent opening in India.
 
-The processor-design infrastructure posting checked for this plan lists Goleta, California. Other Quantum AI postings may list different US research locations. Recheck location, relocation, and work-authorization requirements before applying. Do not assume the relevant team has an equivalent opening in India.
+## Application bar
 
-## 6. Application bar
-
-Apply when the evidence is real, not when every checklist item looks green:
-- Can explain the relevant quantum concepts without scripts.
-- Can write and debug reliable Python.
-- Can design, test, and operate a reproducible software system.
-- Has practical CI/CD, Linux, Git, and systems-design examples.
-- Can defend a research benchmark, including negative results and limitations.
-- Can solve role-level coding and systems interviews.
-
-The hiring process remains competitive and uncertain. Strong preparation improves the quality of candidacy; it cannot guarantee selection.
+Apply when you can explain the relevant quantum concepts, write and debug reliable Python, design and test reproducible systems, defend your research benchmark and pass role-level coding/systems interviews. The hiring process is competitive and uncertain.
