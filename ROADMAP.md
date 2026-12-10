@@ -1,224 +1,259 @@
-# Quantum Intelligence Lab — 24-Month Career and Scientific Roadmap
+# Quantum Intelligence Lab — 24-Month Frontier Quantum + AI Roadmap
 
 ## Mission
 
-In 24 months, build a credible, evidence-backed profile for **quantum software engineering / research engineering**, with a specialization project in **AI for quantum error correction and control**.
+In 24 months, build a credible, evidence-backed profile as a **software engineer specializing in AI for quantum systems**. Target quantum computing companies, quantum software/control vendors, frontier AI labs doing scientific work, research groups, universities and quantum startups.
 
 **Start:** December 2026  
 **Target review:** December 2028  
 **Commitment:** 10 hours/week (approximately 1,040 hours over 104 weeks)  
 **Primary ambition:** deep understanding  
-**Career target:** Quantum AI software / infrastructure engineering, not a claim of becoming a quantum research scientist in two years.
+**Career identity:** reliable software engineer + quantum information foundations + AI-for-quantum specialization.
 
-## Honest feasibility assessment
+## The profile
 
-A two-year target is aggressive but more plausible because this plan builds on existing software development experience and a mathematics / physics / computer-science education. The strategy is to narrow the target rather than rush every branch of quantum science.
+This is a T-shaped plan.
 
-The best near-term entry route is **software engineering for quantum research infrastructure**: scientific software, reliable experiment pipelines, simulation orchestration, testing, reproducibility, and researcher-facing tools. AI-for-quantum becomes the differentiating research portfolio.
+**Software engineering is the durable core:** production Python, C++ or Rust, Linux, Git, testing, CI/CD, APIs, systems design, workflow orchestration, performance and reproducibility.
 
-This plan does **not** guarantee a Google offer. Hiring depends on role availability, interview performance, demonstrated experience, location/work authorization, team fit, and competition. Job descriptions are snapshots and must be rechecked before applying.
+**Quantum + AI is the specialization:** quantum mechanics, information, circuits, algorithms, noise, QEC, neural decoding, and adaptive quantum control.
 
-## What Google Quantum AI hiring signals currently suggest
+The plan is not “learn quantum APIs and apply to AI companies.” It is to become an engineer who can build dependable scientific software and defend the underlying quantum/AI methods.
 
-As checked on 9 December 2026:
+## Why a two-year target is a stretch, not a guarantee
 
-- A Google **Software Engineer, Processor Design Infrastructure, Quantum AI** posting lists a bachelor's degree or equivalent practical experience; two years of software development in Python/C++/Go/Rust including Python; two years building CI/CD pipelines, build systems, or developer infrastructure; and Linux, Git, and automated testing. Preferred experience includes cloud/container workflows, HPC scheduling, engineering/scientific data pipelines, artifact stores, EDA tools, and working with hardware engineers or physicists. [Official posting](https://www.google.com/about/careers/applications/jobs/results/121755350285066950-software-engineer-processor-design-infrastructure-quantum-ai)
-- A **Senior Software Engineer, Quantum AI** posting lists three years of software development, two years of systems design, and Python; preferred qualifications include C++/Rust or high-performance computing, MLIR, quantum-control context, and familiarity with Cirq or Stim. [Official posting](https://www.google.com/about/careers/applications/jobs/results/75866544231326406-senior-software-engineer-quantum-ai)
-- Current **Research Scientist** QEC postings ask for a PhD or equivalent deep research experience, and relevant research/publication experience; experimental roles additionally ask for hands-on quantum-system calibration/operation. These are not the sensible two-year primary target from the present starting point. [QEC experiments role](https://www.google.com/about/careers/applications/jobs/results/141343429106770630-research-scientist-error-correction-experiments-quantum-ai) · [QEC research role](https://www.google.com/about/careers/applications/jobs/results/80321648309215942-research-scientist-quantum-error-correction-quantum-ai)
+The 24-month horizon gives approximately 1,040 focused study hours. It is an ambitious development target, not a compressed PhD. It builds on prior software-development experience and an applied-mathematics/CS background, but job requirements must still be checked against actual evidence, experience, role level, work authorization and location.
 
-Google's team is also doing work at the intersection of reinforcement learning and QEC: a 2026 paper studies using error-detection events to adapt quantum control under drift. [Google Research overview](https://research.google/blog/towards-a-quantum-computer-that-learns-from-its-errors/) · [Nature paper](https://www.nature.com/articles/s41586-026-10759-2). AlphaQubit is another relevant example of neural-network decoding for surface-code error correction. [Google DeepMind overview](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphaqubit-quantum-error-correction/) · [Nature paper](https://www.nature.com/articles/s41586-024-08148-8).
+A 7 December 2026 snapshot from The Quantum Insider's job tracker reported quantum software/algorithms roles across 62 employers, while also noting that many postings request PhD-level qualifications. This suggests a real market, but not an abundance of entry-level jobs. [Market snapshot](https://jobs.thequantuminsider.com/roles/quantum-software-and-algorithms.html).
 
-**Interpretation:** aim first for the software / infrastructure side of Quantum AI. Treat research-scientist roles as a longer route requiring deeper academic or equivalent research credentials.
+## Target ecosystem
 
-## Two-year success definition
+The employer universe is intentionally diversified:
 
-By month 24, aim to have:
-1. Strong working understanding of linear algebra, complex amplitudes, probability, introductory quantum mechanics, qubits, gates, measurement, entanglement, stabilizers, and basic QEC.
-2. Strong Python engineering plus practical C++ or Rust foundations.
-3. Linux, Git, testing, CI/CD, Docker, workflow orchestration, data pipelines, and reproducible experiment infrastructure.
-4. A quantum software project that another engineer can install, test, run, and extend.
-5. An AI-for-QEC benchmark with a classical decoder baseline, reproducible data generation, robust evaluation, and documented limitations.
-6. One technical report / preprint-quality write-up, plus meaningful open-source contributions or external expert feedback.
-7. Interview readiness for software engineering roles and the ability to explain the physics and algorithms behind the portfolio.
+1. **Core quantum organizations:** Google Quantum AI, Microsoft Quantum, IBM Quantum, Quantinuum, IonQ, Xanadu, QuEra, Atom Computing, PsiQuantum, Rigetti, Pasqal, IQM, Infleqtion, D-Wave.
+2. **Quantum software/control infrastructure:** NVIDIA CUDA-Q, Q-CTRL, Quantum Machines, Classiq, Qblox.
+3. **Frontier AI / scientific AI:** Anthropic, OpenAI and Meta, targeting relevant science, research-engineering and agentic-lab roles—not assuming each has a dedicated quantum hardware team.
+4. **Indian research and industry:** IISc/C-DAC, IIT Madras, IIT Bombay, IIT Delhi, IIT Kanpur, TIFR, RRI, IISERs, NITs with active groups/teaching labs, QpiAI, RSL Quantum, QNu Labs and other mission-supported startups.
+5. **International academic ecosystems:** MIT, Waterloo IQC, Harvard, QuTech/TU Delft, ETH Zurich, Oxford and NUS.
+
+See [organization landscape](career-targets/organization-landscape.md) and [India research map](career-targets/india-research-and-industry-map.md) for role types, distinctions and links.
+
+### Important distinction: AI labs are not all quantum hardware labs
+
+- Anthropic published a 2026 science-team study in which Claude designed more resource-efficient quantum circuits.
+- OpenAI documented Codex assisting a researcher at MIT's superconducting-qubit lab with routine measurement workflows.
+- Meta's Open Catalyst work applies AI to accelerate quantum-mechanical materials simulations.
+- Microsoft has an explicit full-stack quantum platform and software research themes spanning compilers, QEC, algorithms and architecture.
+
+These are valuable intersections, but their hiring paths differ. Track each team's actual mandate and role requirements.
+
+## Target role families
+
+Search beyond the exact title “Quantum AI Engineer”:
+- Software Engineer — Quantum Computing / Quantum AI
+- Research Software Engineer — Quantum Information
+- Quantum Software Engineer
+- Quantum Compiler Engineer
+- Developer Tools / Runtime Engineer — Quantum
+- Scientific Software Engineer
+- HPC / Simulation Infrastructure Engineer
+- Quantum Error Correction Software Engineer
+- Quantum Control Software Engineer
+- Machine Learning Engineer — Scientific AI / Quantum
+- Research Engineer — AI for Science
+- ML Research Engineer — decoding, control, simulation or circuit design
+- Experiment Automation / Lab Software Engineer
+
+Research Scientist roles remain a longer path if they require a PhD or equivalent research record.
 
 ## Weekly operating system — 10 hours
 
 | Workstream | Hours/week | Purpose |
 |---|---:|---|
-| Mathematics and quantum theory | 3 | Derive and understand fundamentals |
-| Software engineering and systems | 2 | Build hiring-relevant engineering depth |
-| AI, quantum coding, experiments | 3 | Build evidence through implementation |
-| Research reading and writing | 2 | Learn the research frontier and communicate clearly |
+| Software engineering and systems | 3 | Build strong, reusable engineering capability |
+| Mathematics, physics and quantum information | 3 | Understand first principles |
+| AI + quantum implementation | 2 | Build specialization through experiments |
+| Research reading and technical writing | 1 | Stay connected to papers and communicate clearly |
+| Open source, interview practice and career evidence | 1 | Turn learning into externally inspectable proof |
+| **Total** | **10** | |
 
-During interview preparation, some of the two research hours can shift to algorithms and system-design practice. Do not remove the mathematical/physics foundation.
+Keep software engineering and quantum/AI both active every month. Shift emphasis by phase, but do not pause one pillar for a whole quarter.
 
-## Phase 1 — Months 1–3 (Dec 2026–Feb 2027): Mathematical and software foundations
+## Phase 1 — Months 1–3 (Dec 2026–Feb 2027): engineering fundamentals + mathematical base
 
 **Science**
 - Linear algebra: vector spaces, matrices, inner products, eigenvalues/eigenvectors, complex vectors.
 - Probability: distributions, conditional probability, expectation, variance.
-- Waves, phase, interference, and introductory classical mechanics.
+- Waves, phase and interference.
 
-**Engineering**
+**Software engineering**
 - Python quality: typing, packaging, testing, profiling, logging.
 - Linux, Git, shell scripting, debugging.
 - CI fundamentals with GitHub Actions.
-- Begin C++ fundamentals: memory, references, RAII, containers, compilation, tests.
+- C++ foundations: memory, references, RAII, containers, compilation, tests.
 
 **Deliverables**
 - Mathematical laboratory notebooks.
-- Tested Python package for vectors/matrices and small numerical experiments.
+- Tested Python numerical package.
 - CI workflow running lint/tests on every push.
-- Short technical note: why complex vector spaces are useful for quantum states.
+- Short technical note on complex vector spaces.
 
-## Phase 2 — Months 4–6 (Mar–May 2027): Quantum mechanics and circuits
+## Phase 2 — Months 4–6 (Mar–May 2027): quantum mechanics + circuit software
 
 **Science**
-- Wave functions and Born rule.
-- Schrödinger equation for simple systems.
+- Wave functions, Born rule, Schrödinger equation for simple systems.
 - Dirac notation, operators, measurement.
-- Qubits, Bloch sphere, unitary gates, tensor products, Bell states.
+- Qubits, Bloch sphere, unitary gates, tensor products and Bell states.
 
 **Engineering**
-- Implement a small state-vector simulator with NumPy.
-- Learn one circuit SDK (Cirq or Qiskit); do not framework-hop.
-- Use QuTiP for selected dynamics examples.
+- Build a small state-vector simulator in NumPy.
+- Learn one circuit SDK (Cirq, Qiskit or Microsoft QDK); choose according to target-team fit rather than framework hopping.
+- Use QuTiP for selected quantum dynamics examples.
+- Add tests, API documentation, CI and profiling.
 
 **Deliverables**
-- State-vector simulator with tests for normalization and unitarity.
+- State-vector and circuit simulator with tests for normalization/unitarity.
 - Bell-state and measurement experiments.
 - Written derivations and reproducible notebooks.
 
-## Phase 3 — Months 7–9 (Jun–Aug 2027): Quantum algorithms, noise, and QEC
+## Phase 3 — Months 7–9 (Jun–Aug 2027): algorithms, noise and error correction
 
 **Science**
 - Deutsch–Jozsa and Grover.
-- Quantum Fourier transform and phase estimation concepts.
+- Quantum Fourier transform and phase estimation.
 - Density matrices and noise channels.
-- Stabilizer formalism and repetition/surface-code concepts.
-- Computational complexity: P, NP, BQP, oracle models, query complexity.
+- Stabilizer formalism, syndromes, repetition/surface-code concepts.
+- Complexity basics: P, NP, BQP, oracle models, query complexity.
 
 **Engineering**
-- Learn Stim for fast stabilizer-circuit simulation.
-- Learn PyMatching as a classical minimum-weight perfect-matching decoder baseline.
-- Build experiment configuration, result storage, and reproducible job execution.
+- Learn Stim for stabilizer-circuit simulation.
+- Learn PyMatching as an appropriate classical decoder baseline.
+- Build experiment configuration, result storage, test fixtures and reproducible job execution.
 
 **Deliverables**
-- Small algorithm implementations with resource accounting.
+- Algorithm implementations with resource accounting.
 - Noise/QEC notebook.
-- A reproducible syndrome-generation pipeline.
+- Reproducible syndrome-generation pipeline.
 
 ## Phase 4 — Months 10–12 (Sep–Nov 2027): AI for quantum error correction
 
 **Research focus**
 - Read AlphaQubit and foundational QEC-decoding literature.
-- Understand syndrome data, decoder inputs/outputs, logical error rate, and noise models.
-- Build a PyTorch neural decoder for a deliberately small simulated task.
-- Compare with a credible classical baseline such as PyMatching.
+- Understand syndrome data, decoder inputs/outputs, logical error rate and noise models.
+- Build a PyTorch neural decoder for a small simulated task.
+- Compare against a credible classical baseline such as PyMatching.
 - Test across seeds, code distances where feasible, and at least one noise-model shift.
+
+**Engineering**
+- Modular code, typed interfaces, dataset versioning, reproducible training, evaluation scripts and CI.
+- Store experiment metadata and artifacts so another person can reproduce a result.
 
 **Deliverables**
 - Reproducible QEC dataset generator.
 - Neural decoder and baseline comparison.
-- Evaluation report: accuracy is not enough; report logical error rate, inference latency, sample needs, robustness, and compute.
-- Research note stating what is and is not demonstrated.
+- Evaluation report covering logical error rate, latency, sample needs, robustness and compute.
+- Research note describing what is and is not demonstrated.
 
-## Phase 5 — Months 13–15 (Dec 2027–Feb 2028): Research-grade software engineering
+## Phase 5 — Months 13–15 (Dec 2027–Feb 2028): research-grade software systems
 
-Build the kind of software researchers can depend on.
+Build software researchers can depend on.
 
 **Skills**
-- C++ or Rust beyond syntax: profiling, memory, concurrency, API design.
+- C++ or Rust beyond syntax: profiling, memory, concurrency and API design.
 - Docker and reproducible environments.
-- CI/CD, integration tests, artifact/version management.
+- CI/CD, integration tests, build automation, artifact/version management.
 - Workflow orchestration and job scheduling.
 - SQL/object storage and scientific data provenance.
-- System design: queues, retries, idempotency, observability, resource limits.
+- System design: queues, retries, idempotency, observability and resource limits.
 
 **Deliverable**
-A quantum experiment workflow platform: submit circuit/simulation jobs, track configs and code versions, store artifacts, retry failures safely, and reproduce a result from a run ID.
+A quantum experiment workflow platform: submit circuit/simulation jobs, track configurations and code versions, store artifacts, retry failures safely, and reproduce a result from a run ID.
 
-## Phase 6 — Months 16–18 (Mar–May 2028): AI for quantum control
+This project maps to roles at quantum hardware companies, software vendors and scientific computing teams.
 
-Study the Google 2026 RL/QEC-control paper after understanding QEC.
+## Phase 6 — Months 16–18 (Mar–May 2028): AI for quantum control and scientific agents
+
+Study Google's 2026 RL/QEC-control work, Microsoft QEC/compiler research, and AI-lab examples of circuit design and experiment automation.
 
 **Project**
-Build a simplified simulator in which a control parameter drifts over time and an agent or adaptive controller uses noisy observations to reduce error.
+Build a simplified environment in which a quantum-control parameter drifts over time and an agent or adaptive controller uses noisy observations to reduce error.
 
 Compare:
 - Fixed calibration.
 - A simple feedback/adaptive baseline.
-- A learned controller (only if the environment and reward are well-defined).
+- A learned controller, only when the environment and reward are well-defined.
 
-Do not claim to reproduce Google's hardware result. This is a toy model to understand the method and its limitations.
+Optionally add an agent workflow for proposing, running and evaluating simulation experiments with strict tool permissions and result validation.
 
 **Deliverable**
-A reproducible report on stability, sample efficiency, robustness to drift, and where RL helps or fails.
+A reproducible report on stability, sample efficiency, robustness to drift, and where adaptive learning helps or fails. Label the environment as a toy simulation; do not claim to reproduce a lab's hardware result.
 
-## Phase 7 — Months 19–21 (Jun–Aug 2028): Open-source and research credibility
+## Phase 7 — Months 19–21 (Jun–Aug 2028): external credibility across the ecosystem
 
-- Improve project quality, tests, documentation, architecture, and examples.
-- Make useful contributions to relevant open-source ecosystems (for example, documentation, tests, issues, or code in quantum simulation/decoding tooling).
-- Ask domain experts for feedback on the QEC report.
-- Write a technical report with methods, baselines, ablations, and limitations.
-- Prepare a concise portfolio page linking code, experiments, paper notes, and results.
+- Improve project quality, tests, documentation, architecture and examples.
+- Make meaningful open-source contributions in quantum simulation, decoding, compilers, developer tools or scientific infrastructure.
+- Ask domain experts in industry or academia for feedback on the QEC report.
+- Identify research groups and startups in India and internationally whose work matches the portfolio.
+- Write a technical report with methods, baselines, ablations and limitations.
+- Prepare a concise portfolio linking code, experiments, paper notes and results.
 
-**Deliverable:** one polished flagship repository and one rigorous technical report.
+**Deliverables:** one polished engineering platform, one rigorous AI/QEC report, and at least one externally reviewed or merged contribution where feasible.
 
-## Phase 8 — Months 22–24 (Sep–Nov 2028): Hiring readiness
+## Phase 8 — Months 22–24 (Sep–Nov 2028): role-specific hiring readiness
 
 **Engineering**
-- Data structures and algorithms in the interview language.
+- Data structures and algorithms.
 - Systems design and API design.
-- Linux, networking, concurrency, testing, debugging.
+- Linux, networking, concurrency, testing and debugging.
 - CI/CD and build-system design.
-- C++/Rust fundamentals and Python fluency.
+- Python fluency and practical C++ or Rust.
 
 **Quantum domain**
-- Explain qubits, measurement, entanglement, gates, noise, stabilizers, and QEC.
-- Walk through the QEC benchmark and justify every baseline.
+- Explain qubits, measurement, entanglement, gates, noise, stabilizers and QEC.
+- Walk through your QEC benchmark and justify every baseline.
 - Explain where classical and quantum methods are competitive.
 
 **Career execution**
-- Map each live job requirement to evidence in the portfolio.
-- Seek referrals and conversations with engineers/researchers based on specific technical work.
-- Apply to Quantum AI software/infrastructure roles and adjacent quantum-computing companies.
-- Consider a general Google SWE role as an alternative entry path, then internal mobility only if a suitable opportunity appears.
-- Reassess location and work authorization requirements; some Quantum AI roles are in US research/lab locations.
+- Build a role tracker across Google, Microsoft, IBM, Quantinuum, IonQ, Xanadu, QuEra, NVIDIA, relevant AI labs, Indian startups and academic research groups.
+- Map every live role requirement to evidence in the portfolio.
+- Seek referrals and technical conversations based on specific work, not generic requests.
+- Apply to software engineering, research engineering, developer infrastructure, compiler, scientific software and AI-for-science roles as appropriate.
+- Reassess geography, work authorization, relocation, and academic prerequisites for every role.
 
-**Deliverable:** role-specific resume, portfolio, mock interviews, and application plan.
+**Deliverables:** role-specific resumes, portfolio, mock interviews, application log and alternative pathways.
 
 ## Primary flagship projects
 
 ### Project A — QEC learning laboratory
-Simulate small stabilizer circuits, generate detector/syndrome data, compare a standard classical decoder with a learned decoder, and measure logical error rate, latency, data efficiency, and robustness to model shift.
+Simulate small stabilizer circuits, generate detector/syndrome data, compare a standard classical decoder with a learned decoder, and measure logical error rate, latency, data efficiency and robustness to model shift.
 
 ### Project B — Quantum experiment workflow platform
-Build a researcher-facing system for configuration, job orchestration, retries, logs, artifact storage, provenance, and exact reruns. This is designed to demonstrate software infrastructure capability, not quantum hardware expertise.
+Build a researcher-facing system for configuration, job orchestration, retries, logs, artifact storage, provenance and exact reruns. This demonstrates software infrastructure capability.
 
-### Project C — Adaptive quantum-control toy environment
-Simulate parameter drift and noisy observations; compare fixed, heuristic, and learned control. Clearly mark it as a simplified simulation.
+### Project C — Adaptive quantum-control environment
+Simulate parameter drift and noisy observations; compare fixed, heuristic and learned control. Clearly mark it as a simplified model.
 
 ## What not to do
-
-- Do not try to master superconducting hardware, neutral atoms, quantum chemistry, every SDK, and QML theory at the same time.
-- Do not spend months watching lectures without solving problems or writing code.
-- Do not market a toy QML classifier as a quantum advantage.
-- Do not claim to reproduce AlphaQubit or Google's RL work unless the actual experimental method, data, and conditions have been reproduced.
-- Do not pursue a Research Scientist title as the two-year primary target without the expected research depth.
+- Do not master every hardware modality, SDK, and QML subfield at once.
+- Do not watch lectures for months without solving problems or writing code.
+- Do not market a toy QML classifier as quantum advantage.
+- Do not claim to reproduce a published system unless its method, data and conditions were actually reproduced.
+- Do not pursue Research Scientist as the two-year primary target when a posting expects a PhD or equivalent research record.
+- Do not focus only on FAANG names; strong quantum startups, labs and research-software teams can be better matches.
 
 ## Review cadence
 
-At the end of every month:
-- What can I now derive without notes?
+Every month:
+- What can I derive without notes?
 - What can I implement and test independently?
-- What evidence did I publish?
+- What engineering evidence did I publish?
 - What did I benchmark against?
-- What remains weak relative to the target job descriptions?
-- What should be removed from the plan to preserve focus?
+- What remains weak relative to target roles?
+- Which target organizations or labs have relevant work now?
+- What should be removed to preserve focus?
 
-At months 6, 12, 18, and 24, conduct a formal portfolio and competency review.
+Formal reviews at months 6, 12, 18 and 24.
 
 ## After month 24
 
-Continue toward research-scientist-level work only if the research itself is compelling. That may mean graduate research, collaboration with a university group, or several more years of specialized study. The two-year engineering target and the longer scientific journey can coexist.
+If research becomes the dominant ambition, consider graduate research, a university collaboration, or several further years of specialized work. The two-year engineering target and a longer scientific journey can coexist.
