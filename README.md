@@ -1,32 +1,48 @@
 # Quantum Intelligence Lab
 
-A first-principles research-learning lab at the intersection of **AI, quantum computing, mathematics, physics, and scientific discovery**.
+A first-principles research and engineering lab at the intersection of **software engineering, AI, quantum computing, mathematics, physics, and scientific discovery**.
 
-**Direction:** AI for quantum science · **Ambition:** deep understanding · **Commitment:** 10 hours/week · **Career target:** become a credible candidate for quantum software / research engineering teams within 24 months.
+**Direction:** AI for quantum science · **Ambition:** deep understanding · **Commitment:** 10 hours/week · **Horizon:** 24 months · **Career strategy:** build a portable profile for frontier quantum teams, AI-for-science labs, research software groups, universities, and quantum startups.
 
-> The objective is scientific understanding—not collecting certificates, chasing qubit counts, or assuming quantum machine learning is automatically superior to classical machine learning.
+> The objective is not to collect certificates or chase qubit counts. It is to become a strong software engineer who understands quantum information and can build AI-enabled tools, experiments, and infrastructure for quantum systems.
 
 ## Start here
-1. Read [the 24-month roadmap](ROADMAP.md).
-2. Read the [Google Quantum AI role strategy](career-targets/google-quantum-ai.md).
-3. Follow the [Year 1 curriculum](curriculum/year-01/README.md).
-4. Set up the [computing environment](foundations/computing-environment.md).
-5. Track work in [weekly tracker](progress/weekly-tracker.md).
-6. Use the [experiment template](research-notebook/experiment-template.md).
+1. Read the [24-month roadmap](ROADMAP.md).
+2. Explore the [organization and research landscape](career-targets/organization-landscape.md).
+3. Read the [India research and startup ecosystem](career-targets/india-research-and-industry-map.md).
+4. Use the [software + quantum-AI skill matrix](career-targets/skill-matrix.md).
+5. Read the [Google Quantum AI role strategy](career-targets/google-quantum-ai.md) as one concrete hiring case study.
+6. Follow the [Year 1 curriculum](curriculum/year-01/README.md).
+7. Set up the [computing environment](foundations/computing-environment.md).
+8. Track work in [weekly tracker](progress/weekly-tracker.md).
 
-## Weekly rhythm
+## The profile we are building
 
-| Activity | Hours |
+**Software engineering is the durable core. Quantum information and AI for quantum systems are the specialization.**
+
+| Pillar | Target capability |
+|---|---|
+| Software engineering | Production Python, C++ or Rust, Linux, Git, testing, APIs, CI/CD, systems design |
+| Quantum foundations | Linear algebra, probability, quantum mechanics, circuits, algorithms, noise, QEC |
+| AI specialization | Neural decoders, quantum control, system identification, scientific ML |
+| Research practice | Paper reading, reproducibility, fair baselines, technical reports, open-source work |
+
+## Weekly rhythm — 10 hours
+
+| Workstream | Hours |
 |---|---:|
-| Mathematics and quantum theory | 3 |
-| Software engineering / systems | 2 |
-| AI, coding, and experiments | 3 |
-| Research reading and technical writing | 2 |
+| Software engineering and systems | 3 |
+| Mathematics, physics and quantum information | 3 |
+| AI + quantum implementation | 2 |
+| Research reading and technical writing | 1 |
+| Open source, interview practice and career evidence | 1 |
 | **Total** | **10** |
+
+The split is adjustable by phase, but both software engineering and quantum/AI remain active throughout the 24 months.
 
 ## Repository map
 - `curriculum/` — foundational syllabus.
-- `career-targets/` — role requirements and target strategy.
+- `career-targets/` — organizations, role families, India ecosystem, skill matrix.
 - `foundations/` — mathematics, physics, computer science, AI.
 - `experiments/` — reproducible computational investigations.
 - `research/` — papers, methodology, research directions, open questions.
@@ -45,7 +61,7 @@ A first-principles research-learning lab at the intersection of **AI, quantum co
 8. Preserve failed experiments and negative results.
 9. Write tests, automate checks, document APIs, and make projects usable by other engineers.
 
-The two-year target is a focused career-transition plan, not a promise of employment. It narrows the research scope and uses existing software experience as leverage; it does not compress a PhD or four years of full-time research into 1,040 study hours.
+The 24-month horizon is a focused development target, not a promise of employment. Approximately 1,040 study hours can strengthen an existing software background and produce substantial evidence; it does not compress a PhD or years of full-time laboratory research.
 
 ## First task
 Start with [Week 1: vectors and vector spaces](curriculum/year-01/quarter-01-mathematics-physics.md). Implement vector operations, visualize their geometry, and explain linear combinations without relying on code output alone.
