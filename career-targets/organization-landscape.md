@@ -105,10 +105,10 @@ Build a faculty/lab shortlist based on the specific topic (QEC, quantum algorith
 ## 5. Quantum startups and Indian companies
 
 A useful Indian startup watchlist includes:
-- [QpiAI](https://qpiai.tech/) — Bengaluru; quantum computing and AI/full-stack direction.
+- [QpiAI](https://www.qpiai.tech/) — Bengaluru; quantum computing and AI/full-stack direction.
 - [RSL Quantum](https://rslquantum.com/) — IIT Delhi-incubated quantum software, simulation, and quantum-intelligence stack.
 - [QNu Labs](https://qnulabs.com/) — Bengaluru; quantum-safe security, QKD/QRNG and communications.
-- BosonQ Psi — engineering simulation and quantum-inspired software; evaluate its current product focus carefully.
+- [BQP (formerly BosonQ Psi)](https://www.bqpsim.com/) — engineering simulation and quantum-inspired optimization; evaluate the current product focus and the distinction between quantum-inspired and gate-model quantum computing.
 - QuPrayog — quantum sensing / metrology.
 - Quanastra — quantum-enabling hardware and detector/cryogenic technologies.
 - Dimira Technologies — quantum hardware-enabling cryogenic components.
