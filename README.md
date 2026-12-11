@@ -11,10 +11,13 @@ A first-principles research and engineering lab at the intersection of **softwar
 2. Explore the [organization and research landscape](career-targets/organization-landscape.md).
 3. Read the [India research and startup ecosystem](career-targets/india-research-and-industry-map.md).
 4. Use the [software + quantum-AI skill matrix](career-targets/skill-matrix.md).
-5. Read the [Google Quantum AI role strategy](career-targets/google-quantum-ai.md) as one concrete hiring case study.
-6. Follow the [Year 1 curriculum](curriculum/year-01/README.md).
-7. Set up the [computing environment](foundations/computing-environment.md).
-8. Track work in [weekly tracker](progress/weekly-tracker.md).
+5. Check the [complete prerequisite map](foundations/prerequisite-map.md) across mathematics, physics, computer science, AI and quantum information.
+6. Follow the [24-month topic coverage map](curriculum/24-month-coverage-map.md).
+7. Use the [master resource library](resources/master-resource-library.md), [video library](resources/video-library.md), and [ChatGPT/Claude learning prompts](prompts/scientific-learning-prompts.md).
+8. Read the [Google Quantum AI role strategy](career-targets/google-quantum-ai.md) as one concrete hiring case study.
+9. Follow the [Year 1 curriculum](curriculum/year-01/README.md).
+10. Set up the [computing environment](foundations/computing-environment.md).
+11. Track work in [weekly tracker](progress/weekly-tracker.md).
 
 ## The profile we are building
 
