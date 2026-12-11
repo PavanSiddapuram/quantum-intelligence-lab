@@ -25,7 +25,7 @@ Labels:
 
 ### Probability and statistics — CORE
 - [Harvard Statistics 110: Probability](https://stat110.hsites.harvard.edu/) — [official YouTube lecture playlist](https://stat110.hsites.harvard.edu/youtube).
-- [MIT 6.041SC Probabilistic Systems Analysis](https://ocw.mit.edu/) — search the OCW course catalogue for current materials.
+- [MIT 6.041SC Probabilistic Systems Analysis](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/) — search the OCW course catalogue for current materials.
 - Text: Blitzstein and Hwang, *Introduction to Probability*.
 - Supplement: [Think Stats](https://greenteapress.com/wp/think-stats-2e/).
 
@@ -36,7 +36,7 @@ Labels:
 
 ### Numerical methods and optimization — CORE
 - [NumPy documentation](https://numpy.org/doc/stable/) and [SciPy documentation](https://docs.scipy.org/doc/scipy/).
-- [MIT 18.335J Introduction to Numerical Methods](https://ocw.mit.edu/) — use the OCW catalogue to locate available materials.
+- [MIT 18.335J Introduction to Numerical Methods](https://ocw.mit.edu/courses/18-335j-introduction-to-numerical-methods-spring-2019/) — use the OCW catalogue to locate available materials.
 - [Boyd and Vandenberghe — Convex Optimization](https://web.stanford.edu/~boyd/cvxbook/) — free author-hosted text; selected chapters.
 - Text: Lloyd N. Trefethen and David Bau, *Numerical Linear Algebra*.
 
@@ -171,7 +171,17 @@ For each paper, identify the prerequisites, reproduce one equation/figure or sma
 
 ---
 
-## 7. How to use this library without drowning in resources
+## 7. Frontier research and explanatory articles
+
+These articles connect the foundations to current research directions. Read them after the relevant prerequisites; a laboratory blog is not a substitute for the paper.
+
+- [Google DeepMind — AlphaQubit](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphaqubit-quantum-error-correction/) — accessible overview of learned surface-code decoding; follow with the Nature paper in the paper list.
+- [Google Research — Reinforcement Learning Control of Quantum Error Correction](https://research.google/blog/towards-a-quantum-computer-that-learns-from-its-errors/) — how QEC detection events can act as a learning signal for adaptive control.
+- [Anthropic — Designing more efficient quantum circuits with Claude](https://www.anthropic.com/research/designing-efficient-quantum-circuits) — AI-assisted circuit design; distinguish benchmarked circuit optimization from general scientific discovery.
+- [OpenAI — How Codex helps run quantum computing experiments](https://openai.com/index/codex-quantum-computing-experiments/) — AI-assisted research workflows in an external quantum laboratory.
+- [Meta AI — Open Catalyst Project](https://ai.meta.com/research/impact/) — AI for quantum-mechanical materials simulation; this is AI-for-science rather than a quantum-computer hardware program.
+
+## 8. How to use this library without drowning in resources
 
 For each subject:
 1. Choose one **CORE primary resource**.
