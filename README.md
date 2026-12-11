@@ -49,7 +49,8 @@ The split is adjustable by phase, but both software engineering and quantum/AI r
 - `foundations/` — mathematics, physics, computer science, AI.
 - `experiments/` — reproducible computational investigations.
 - `research/` — papers, methodology, research directions, open questions.
-- `resources/` — courses, books, tools, datasets, institutions.
+- `resources/` — courses, books, tools, datasets, institutions, video and research-resource maps.
+- `prompts/` — reusable ChatGPT/Claude prompts for concepts, derivations, papers, coding and critical review.
 - `research-notebook/` — experiment and paper templates.
 - `progress/` — weekly tracking and assessments.
 
