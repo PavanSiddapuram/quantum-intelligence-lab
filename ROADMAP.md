@@ -36,7 +36,7 @@ The employer universe is intentionally diversified:
 4. **Indian research and industry:** IISc/C-DAC, IIT Madras, IIT Bombay, IIT Delhi, IIT Kanpur, TIFR, RRI, IISERs, NITs with active groups/teaching labs, QpiAI, RSL Quantum, QNu Labs and other mission-supported startups.
 5. **International academic ecosystems:** MIT, Waterloo IQC, Harvard, QuTech/TU Delft, ETH Zurich, Oxford and NUS.
 
-See [organization landscape](career-targets/organization-landscape.md) and [India research map](career-targets/india-research-and-industry-map.md) for role types, distinctions and links.
+See [organization landscape](career-targets/organization-landscape.md) and [India research map](career-targets/india-research-and-industry-map.md) for role types, distinctions and links. Use the [complete prerequisite map](foundations/prerequisite-map.md), [24-month topic coverage map](curriculum/24-month-coverage-map.md), [master resource library](resources/master-resource-library.md), [video library](resources/video-library.md), and [scientific learning prompts](prompts/scientific-learning-prompts.md) to execute the plan.
 
 ### Important distinction: AI labs are not all quantum hardware labs
 
