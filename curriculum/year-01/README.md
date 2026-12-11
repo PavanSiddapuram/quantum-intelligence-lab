@@ -11,6 +11,9 @@
 | D | Coding and experiments | 2 |
 | E | Research reading, writing, review | 2 |
 
+## Before starting
+Use the [complete prerequisite map](../../foundations/prerequisite-map.md) and the [24-month coverage map](../24-month-coverage-map.md). The first year is the science foundation; software engineering continues in parallel throughout all 24 months. Find selected videos in [the video library](../../resources/video-library.md) and use [scientific learning prompts](../../prompts/scientific-learning-prompts.md) when a concept is difficult.
+
 ## Quarter 1 — Mathematical and physical language
 - [Block 1: Linear algebra and complex numbers](quarter-01-mathematics-physics.md)
 - Block 2: probability, information, and dynamical systems
